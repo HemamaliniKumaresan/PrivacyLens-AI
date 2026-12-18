@@ -1,0 +1,14 @@
+case,year,fine_eur_m,log10_fine,violation,hybrid_score,hybrid_level,rules_only_score,source
+Meta Platforms Ireland — EU-US transfers,2023,1200.0,3.0791812460476247,Cross-border transfer without adequate safeguards (post-Schrems II),26.9,Low,28,"Irish DPC decision; widely reported e.g. gdprlocal.com, securiti.ai"
+Amazon Europe Core — behavioural ads,2021,746.0,2.8727388274726686,Behavioural advertising without valid consent basis,55.8,Medium,45,Luxembourg CNPD; complydog.com summary
+TikTok Technology — EU-China transfers,2025,530.0,2.724275869600789,Cross-border transfer to China without adequate safeguards,26.9,Low,28,"Irish DPC decision, May 2025; gdprlocal.com"
+Instagram (Meta) — children's accounts,2022,405.0,2.6074550232146687,Public-by-default settings exposing children's contact info,81.9,High,90,"Irish DPC, Sept 2022"
+Meta Platforms Ireland — ads legal basis,2023,390.0,2.591064607026499,Invalid legal basis (contract/consent) for behavioural advertising,53.0,Medium,45,"Irish DPC, Jan 2023"
+TikTok Technology — children's accounts,2023,345.0,2.537819095073274,Child accounts public by default; inadequate parental verification,81.9,High,90,"Irish DPC, Sept 2023"
+LinkedIn Ireland — ad profiling,2024,310.0,2.4913616938342726,Invalid legal basis for behavioural-analysis-based ad targeting,53.0,Medium,45,"Irish DPC, Oct 2024"
+Uber — driver data transfer to US,2024,290.0,2.462397997898956,Cross-border transfer of driver data (incl. sensitive categories) without safeguards,59.0,Medium,58,"Dutch DPA, Jan 2024"
+WhatsApp Ireland — transparency,2021,225.0,2.3521825181113627,Insufficient transparency on data shared with other Meta companies,15.8,Low,25,"Irish DPC, Sept 2021"
+Google — cookie consent,2021,150.0,2.1760912590556813,Cookie banners without an equally easy 'refuse' option,75.0,High,65,CNIL (France); reported in multiple fine-tracker summaries
+Shein (Infinite Styles) — cookie consent,2025,150.0,2.1760912590556813,Cookie consent failures,55.8,Medium,45,"CNIL (France), 2025"
+Criteo — ad-tech consent,2023,40.0,1.6020599913279625,Failures in obtaining valid consent for ad tracking as a data broker/processor,72.5,High,65,"CNIL (France), 2023"
+H&M — employee data (Nuremberg),2020,35.25,1.5471591213274176,"Excessive, informally recorded employee data incl. health/personal details",69.6,High,60,"Hamburg DPA, Oct 2020"

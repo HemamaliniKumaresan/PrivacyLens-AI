@@ -1,0 +1,6 @@
+model,600,1200,3000,12000
+Gradient Boosting,0.762,0.806,0.814,0.856
+Hybrid (feature injection),0.825,0.824,0.825,0.86
+"Hybrid (fixed 55/45 blend, original)",0.653,0.644,0.654,0.66
+Hybrid (stacked + disagreement) [proposed],0.792,0.809,0.823,0.857
+Rules-only (tuned thresholds),0.682,0.653,0.678,0.66

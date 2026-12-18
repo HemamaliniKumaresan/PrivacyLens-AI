@@ -1,0 +1,17 @@
+profile,tau,method,Model success,True validity,Mean cost,Mean #changes
+organisational,0.1,Exact (proposed),1.000 ± 0.000,1.000 ± 0.000,2.071 ± 0.127,1.393 ± 0.045
+organisational,0.1,Greedy,1.000 ± 0.000,1.000 ± 0.000,2.255 ± 0.169,1.514 ± 0.059
+organisational,0.1,Oracle (true risk),1.000 ± 0.000,1.000 ± 0.000,1.432 ± 0.039,1.196 ± 0.027
+organisational,0.1,Random search,1.000 ± 0.000,0.999 ± 0.002,5.700 ± 0.173,2.619 ± 0.066
+organisational,0.2,Exact (proposed),1.000 ± 0.000,0.981 ± 0.009,1.743 ± 0.062,1.279 ± 0.036
+organisational,0.2,Greedy,1.000 ± 0.000,0.986 ± 0.005,1.845 ± 0.093,1.324 ± 0.036
+organisational,0.2,Oracle (true risk),1.000 ± 0.000,1.000 ± 0.000,1.432 ± 0.039,1.196 ± 0.027
+organisational,0.2,Random search,1.000 ± 0.000,0.987 ± 0.008,5.389 ± 0.101,2.529 ± 0.059
+uniform,0.1,Exact (proposed),1.000 ± 0.000,1.000 ± 0.000,1.317 ± 0.052,1.317 ± 0.052
+uniform,0.1,Greedy,1.000 ± 0.000,1.000 ± 0.000,1.321 ± 0.055,1.321 ± 0.055
+uniform,0.1,Oracle (true risk),1.000 ± 0.000,1.000 ± 0.000,1.139 ± 0.027,1.139 ± 0.027
+uniform,0.1,Random search,1.000 ± 0.000,1.000 ± 0.000,2.408 ± 0.049,2.408 ± 0.049
+uniform,0.2,Exact (proposed),1.000 ± 0.000,0.989 ± 0.002,1.213 ± 0.028,1.213 ± 0.028
+uniform,0.2,Greedy,1.000 ± 0.000,0.990 ± 0.002,1.215 ± 0.030,1.215 ± 0.030
+uniform,0.2,Oracle (true risk),1.000 ± 0.000,1.000 ± 0.000,1.139 ± 0.027,1.139 ± 0.027
+uniform,0.2,Random search,1.000 ± 0.000,0.986 ± 0.010,2.298 ± 0.038,2.298 ± 0.038
